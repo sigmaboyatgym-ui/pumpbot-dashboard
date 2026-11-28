@@ -5052,9 +5052,29 @@
    "ts": 1795891332,
    "value": -7.046989,
    "type": "realized"
+  },
+  {
+   "ts": 1795891440,
+   "value": -7.046989,
+   "type": "realized"
   }
  ],
  "fills": [
+  {
+   "id": 1368,
+   "ts": 1795891440,
+   "side": "buy",
+   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+   "symbol": "nelson",
+   "sol_amount": 0.017862,
+   "sig": null,
+   "trader_id": 43,
+   "reason": "copy DQMq\u2026tSus",
+   "pnl_sol": null,
+   "time": "Nov 28, 10:44 AM PST",
+   "trader": "Manual",
+   "solscan": null
+  },
   {
    "id": 1367,
    "ts": 1795891332,
@@ -6539,21 +6559,6 @@
    "time": "Nov 22, 10:00 AM PST",
    "trader": "Manual",
    "solscan": null
-  },
-  {
-   "id": 1193,
-   "ts": 1795370142,
-   "side": "buy",
-   "mint": "FuKY3dk7QmpbDdQRjzbjB3G6PiCuqKNvN4dAWDpwpump",
-   "symbol": "OpenIndex",
-   "sol_amount": 0.004238,
-   "sig": null,
-   "trader_id": 43,
-   "reason": "copy DQMq\u2026tSus",
-   "pnl_sol": null,
-   "time": "Nov 22, 09:55 AM PST",
-   "trader": "Manual",
-   "solscan": null
   }
  ],
  "positions": [
@@ -7084,6 +7089,17 @@
    "trader_id": 39,
    "trader": "87rR",
    "time": "Nov 27, 05:44 AM PST"
+  },
+  {
+   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+   "symbol": "nelson",
+   "qty_raw": 13905822762,
+   "decimals": 6,
+   "cost_sol": 0.017862,
+   "opened_at": 1795891440,
+   "trader_id": 43,
+   "trader": "Manual",
+   "time": "Nov 28, 10:44 AM PST"
   }
  ],
  "traders": [
@@ -7164,7 +7180,7 @@
    "handle": null,
    "kind": "wallet",
    "mode": "paper_silent",
-   "copies": 126,
+   "copies": 127,
    "realized": -0.573042,
    "wallets": [
     "DQMqCjCiRS8BAkZ2xrJ7QJPqUjoHnRDoPtcXMiEPtSus"
@@ -7313,6 +7329,17 @@
   "mode": "PAPER"
  },
  "alerts": [
+  {
+   "ts": 1795891433,
+   "side": "buy",
+   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+   "symbol": null,
+   "trader_id": 43,
+   "amount_usd": 200.32511626489296,
+   "chain": "solana",
+   "time": "Nov 28, 10:43 AM PST",
+   "trader": "Unknown"
+  },
   {
    "ts": 1795891328,
    "side": "sell",
@@ -7686,17 +7713,6 @@
    "chain": "solana",
    "time": "Nov 28, 10:03 AM PST",
    "trader": "Unknown"
-  },
-  {
-   "ts": 1795889029,
-   "side": "buy",
-   "mint": "55kbJ4drEUH17P3ymyVeRPJ9AkQrjEmUoB1iQ4Bipump",
-   "symbol": null,
-   "trader_id": 48,
-   "amount_usd": 35.12616400923,
-   "chain": "solana",
-   "time": "Nov 28, 10:03 AM PST",
-   "trader": "Unknown"
   }
  ],
  "decisions": [
@@ -7859,9 +7875,9 @@
    "ok": true
   }
  },
- "publishedAt": 1795891389,
- "publishedAtText": "Nov 28, 10:43 AM PST",
- "dataChangedAt": 1795891389,
- "dataChangedAtText": "Nov 28, 10:43 AM PST",
+ "publishedAt": 1795891451,
+ "publishedAtText": "Nov 28, 10:44 AM PST",
+ "dataChangedAt": 1795891451,
+ "dataChangedAtText": "Nov 28, 10:44 AM PST",
  "note": "Read-only public view. Live marks exclude exit slippage and fees. Chart: realized P&L plus 15-min marked samples."
 }
