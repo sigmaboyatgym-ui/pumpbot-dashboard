@@ -7418,6 +7418,39 @@
  },
  "alerts": [
   {
+   "ts": 1795915166,
+   "side": "buy",
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "symbol": null,
+   "trader_id": 42,
+   "amount_usd": 70.43838978052,
+   "chain": "solana",
+   "time": "Nov 28, 05:19 PM PST",
+   "trader": "Unknown"
+  },
+  {
+   "ts": 1795915046,
+   "side": "buy",
+   "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
+   "symbol": null,
+   "trader_id": 43,
+   "amount_usd": 1.000552850592,
+   "chain": "solana",
+   "time": "Nov 28, 05:17 PM PST",
+   "trader": "Unknown"
+  },
+  {
+   "ts": 1795914957,
+   "side": "buy",
+   "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
+   "symbol": null,
+   "trader_id": 43,
+   "amount_usd": 1.00098004249065,
+   "chain": "solana",
+   "time": "Nov 28, 05:15 PM PST",
+   "trader": "Unknown"
+  },
+  {
    "ts": 1795914739,
    "side": "sell",
    "mint": "6zrfxdpn8HNtkEoTyaQA5XAya9koZpaETysYiK8Tpump",
@@ -7768,42 +7801,24 @@
    "chain": "solana",
    "time": "Nov 28, 03:51 PM PST",
    "trader": "Unknown"
-  },
-  {
-   "ts": 1795909473,
-   "side": "buy",
-   "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
-   "symbol": null,
-   "trader_id": 43,
-   "amount_usd": 1.0003027190965141,
-   "chain": "solana",
-   "time": "Nov 28, 03:44 PM PST",
-   "trader": "Unknown"
-  },
-  {
-   "ts": 1795909232,
-   "side": "buy",
-   "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
-   "symbol": null,
-   "trader_id": 43,
-   "amount_usd": 0.999903121649012,
-   "chain": "solana",
-   "time": "Nov 28, 03:40 PM PST",
-   "trader": "Unknown"
-  },
-  {
-   "ts": 1795909045,
-   "side": "buy",
-   "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
-   "symbol": null,
-   "trader_id": 43,
-   "amount_usd": 1.000915947502848,
-   "chain": "solana",
-   "time": "Nov 28, 03:37 PM PST",
-   "trader": "Unknown"
   }
  ],
  "decisions": [
+  {
+   "time": "Nov 28, 05:17 PM PST",
+   "text": "ignored tx 549UTaXKV7\u2026 on 6x4w7S\u2026: not signed by trader (signers FHpcNS,HaDMVZ; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 05:16 PM PST",
+   "text": "ignored tx WcjHowncMH\u2026 on DQMqCj\u2026: not signed by trader (signers DqaFKF,E9BzZE; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 05:15 PM PST",
+   "text": "ignored tx 4oBJPc8Nyb\u2026 on DQMqCj\u2026: not signed by trader (signers DqaFKF,E9BzZE; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
   {
    "time": "Nov 28, 05:13 PM PST",
    "text": "ignored tx 6t2TG8cVac\u2026 on 9tH2zR\u2026: not signed by trader (signers 6aQtW5; airdrop/fee distribution/transfer in)",
@@ -7938,21 +7953,6 @@
    "time": "Nov 28, 05:11 PM PST",
    "text": "ignored tx 4CEbRVNhPP\u2026 on 4dmGMP\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
    "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 05:11 PM PST",
-   "text": "ignored tx 4b9bDe3Cr1\u2026 on DQMqCj\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 05:11 PM PST",
-   "text": "ignored tx 2VPBFCWBEE\u2026 on FRt9zu\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 05:11 PM PST",
-   "text": "ignored tx 2voUnjtPrX\u2026 on 9HJ7yT\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
   }
  ],
  "health": {
@@ -7963,8 +7963,8 @@
    "ok": true
   }
  },
- "publishedAt": 1795914868,
- "publishedAtText": "Nov 28, 05:14 PM PST",
+ "publishedAt": 1795915170,
+ "publishedAtText": "Nov 28, 05:19 PM PST",
  "dataChangedAt": 1795909118,
  "dataChangedAtText": "Nov 28, 03:38 PM PST",
  "note": "Read-only public view. Live marks exclude exit slippage and fees. Chart: realized P&L plus 15-min marked samples."
