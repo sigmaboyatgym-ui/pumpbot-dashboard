@@ -7418,6 +7418,17 @@
  },
  "alerts": [
   {
+   "ts": 1795913533,
+   "side": "buy",
+   "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
+   "symbol": null,
+   "trader_id": 46,
+   "amount_usd": 4.995352920560097,
+   "chain": "solana",
+   "time": "Nov 28, 04:52 PM PST",
+   "trader": "Unknown"
+  },
+  {
    "ts": 1795912935,
    "side": "buy",
    "mint": "ABvTPyjJ1VY5YHeXoEsKCDbZEAioHuunA53F3p3jpump",
@@ -7790,20 +7801,39 @@
    "chain": "solana",
    "time": "Nov 28, 03:21 PM PST",
    "trader": "Unknown"
-  },
-  {
-   "ts": 1795908058,
-   "side": "buy",
-   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
-   "symbol": null,
-   "trader_id": 43,
-   "amount_usd": 1.000407383767,
-   "chain": "solana",
-   "time": "Nov 28, 03:20 PM PST",
-   "trader": "Unknown"
   }
  ],
  "decisions": [
+  {
+   "time": "Nov 28, 04:52 PM PST",
+   "text": "ignored tx 4LBvfj4XrZ\u2026 on 5pUgxQ\u2026: not signed by trader (signers 8b7R5P,E9BzZE; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 04:52 PM PST",
+   "text": "ignored tx KH7pJn8b7L\u2026 on 6x4w7S\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 04:52 PM PST",
+   "text": "ignored tx 5TCLBBQvXa\u2026 on DdM1ty\u2026: not signed by trader (signers 8LJWz8; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 04:52 PM PST",
+   "text": "ignored tx 2H6XohW3de\u2026 on DQMqCj\u2026: not signed by trader (signers J5fNwK; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 04:52 PM PST",
+   "text": "ignored tx 3r9pxoKL9H\u2026 on DdM1ty\u2026: not signed by trader (signers 6aQtW5; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
+  {
+   "time": "Nov 28, 04:49 PM PST",
+   "text": "ignored tx NiiTp5PvBa\u2026 on DQMqCj\u2026: not signed by trader (signers G7zvt1,3d8dMc; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
   {
    "time": "Nov 28, 04:49 PM PST",
    "text": "ignored tx 5begwMWWzR\u2026 on 9tH2zR\u2026: not signed by trader (signers 6aQtW5; airdrop/fee distribution/transfer in)",
@@ -7923,36 +7953,6 @@
    "time": "Nov 28, 04:41 PM PST",
    "text": "ignored tx 3eSfsApW4v\u2026 on FRt9zu\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
    "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 04:41 PM PST",
-   "text": "ignored tx wabDK3Lm7P\u2026 on 6x4w7S\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 04:41 PM PST",
-   "text": "ignored tx 3Aeu8RqDci\u2026 on 9HJ7yT\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 04:41 PM PST",
-   "text": "ignored tx 3XCxSQMLpA\u2026 on 4dmGMP\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 04:41 PM PST",
-   "text": "ignored tx 4tgSG655Eb\u2026 on 4dmGMP\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 04:40 PM PST",
-   "text": "ignored tx 2GGBqK1BqH\u2026 on 6x4w7S\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
-  },
-  {
-   "time": "Nov 28, 04:40 PM PST",
-   "text": "ignored tx XmZYyNSSLX\u2026 on DQMqCj\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
   }
  ],
  "health": {
@@ -7963,8 +7963,8 @@
    "ok": true
   }
  },
- "publishedAt": 1795913358,
- "publishedAtText": "Nov 28, 04:49 PM PST",
+ "publishedAt": 1795913660,
+ "publishedAtText": "Nov 28, 04:54 PM PST",
  "dataChangedAt": 1795909118,
  "dataChangedAtText": "Nov 28, 03:38 PM PST",
  "note": "Read-only public view. Live marks exclude exit slippage and fees. Chart: realized P&L plus 15-min marked samples."
