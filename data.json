@@ -7422,6 +7422,17 @@
  },
  "alerts": [
   {
+   "ts": 1795952332,
+   "side": "buy",
+   "mint": "8RNUw4N655VSrZKuhGdywhbSMDTrheguFPfxbpE2NZHQ",
+   "symbol": null,
+   "trader_id": 42,
+   "amount_usd": 103.369083,
+   "chain": "solana",
+   "time": "Nov 29, 03:38 AM PST",
+   "trader": "Unknown"
+  },
+  {
    "ts": 1795951822,
    "side": "buy",
    "mint": "3Lr8Wifrs5SdrUqDqnmaEXsezEamurK9HHZJLmVapump",
@@ -7794,20 +7805,14 @@
    "chain": "solana",
    "time": "Nov 29, 02:46 AM PST",
    "trader": "Unknown"
-  },
-  {
-   "ts": 1795948423,
-   "side": "sell",
-   "mint": "8hJUz2ggdXTTJMvDayWiJXamJKd9vT1dtSLQgf8qpump",
-   "symbol": null,
-   "trader_id": 45,
-   "amount_usd": 1.8865875685199998,
-   "chain": "solana",
-   "time": "Nov 29, 02:33 AM PST",
-   "trader": "Unknown"
   }
  ],
  "decisions": [
+  {
+   "time": "Nov 29, 03:36 AM PST",
+   "text": "ignored tx qXbY1CoBXd\u2026 on 9tH2zR\u2026: not signed by trader (signers 6aQtW5; airdrop/fee distribution/transfer in)",
+   "kind": "skipped"
+  },
   {
    "time": "Nov 29, 03:34 AM PST",
    "text": "ignored tx 3k7Yk8qwau\u2026 on DQMqCj\u2026: not signed by trader (signers DqaFKF,E9BzZE; airdrop/fee distribution/transfer in)",
@@ -7952,11 +7957,6 @@
    "time": "Nov 29, 03:25 AM PST",
    "text": "ignored tx 4wnaNv7bGP\u2026 on GNK5ww\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
    "kind": "skipped"
-  },
-  {
-   "time": "Nov 29, 03:24 AM PST",
-   "text": "ignored tx cWPswamZkE\u2026 on AH39Bn\u2026: not signed by trader (signers HckQ93; airdrop/fee distribution/transfer in)",
-   "kind": "skipped"
   }
  ],
  "health": {
@@ -7967,8 +7967,8 @@
    "ok": true
   }
  },
- "publishedAt": 1795952060,
- "publishedAtText": "Nov 29, 03:34 AM PST",
+ "publishedAt": 1795952363,
+ "publishedAtText": "Nov 29, 03:39 AM PST",
  "dataChangedAt": 1795947522,
  "dataChangedAtText": "Nov 29, 02:18 AM PST",
  "note": "Read-only public view. Live marks exclude exit slippage and fees. Chart: realized P&L plus 15-min marked samples."
